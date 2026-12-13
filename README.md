@@ -1,35 +1,37 @@
 # Bruno Bertini
-### 🤖 Criador do BAE (Bertini Agents Ecosystem) · AI Maker · Automação e Infraestrutura
+### Criador do BAE (Bertini Agents Ecosystem) · AI Maker · Ibirité/MG 🇧🇷
 
-Construo ecossistemas autônomos de agentes de IA e automações de ponta a ponta. Sou o criador do **BAE (Bertini Agents Ecosystem)** — uma infraestrutura independente que opera 24/7 coletando dados, sintetizando com LLMs e distribuindo conteúdo em canais digitais, tudo orquestrado por uma frota de agentes próprios.
+Construo e opero em público um ecossistema de agentes de IA que trabalha em
+negócios reais: uma frota de agentes (Hermes + Muse) coordenada por regras
+verificáveis — toda conclusão precisa de evidência, toda melhoria aplicada
+carrega o crédito de quem ajudou, e o humano decide.
 
-Unindo desenvolvimento de software, inteligência artificial aplicada e otimização de recursos de hardware (incluindo reaproveitamento de hardware de baixo custo como servidores ARM e TV Box).
+Estudo Engenharia de Software e documento o método aprendendo fazendo:
+opero o sistema, estudo o artefato, devolvo o artefato validado ao negócio.
 
----
+### O que está no ar
+* **BAE** — orquestração multiagente com governança por evidência (regras
+  públicas R1–R10: frescor de evidência, recibo de fechamento, decisão
+  simulada antes de valer). Vídeo de apresentação feito pelo próprio sistema:
+  https://www.youtube.com/watch?v=yFh1a8-QR4o
+* **bae-skills** — catálogo público de 450 skills do ecossistema, 61 publicadas
+  na íntegra e sanitizadas (sem segredos).
+* **bae-ecosystem-blueprint** — arquitetura e governança do BAE em aberto.
+* **tvbox-linux-server-guide** — TV Box reaproveitada como servidor Linux headless.
 
-### 🚀 No que estou trabalhando hoje:
-* **BAE Ecosystem (450 skills autorais):** Orquestração multi-agente para jornalismo local (6 cidades de MG: Ibirité, Contagem, Brumadinho, Betim, Sarzedo, Mario Campos), síntese de notícias via LLM e publicação automática (WordPress, Telegram, WhatsApp via Evolution API).
-* **Infraestrutura Híbrida & Custo Zero:** Servidor Oracle Cloud ARM64 (free tier) integrado a nós locais (TV Box / Armbian / Debian). LLMs 100% em free-tier (OpenRouter + Nous) com fallback automático — sem custo de API.
-* **Self-Improvement Loop:** O ecossistema aprende sozinho: cada tarefa vira skill, cada skill é auditada e versionada. Governança de frota com auditoria cruzada e HITL (human-in-the-loop) para ações irreversíveis.
-* **Presença & Autoridade (Wikidata):** Entidades BAE (Bertini Notícias, Cine Bertini, Bertini Produções, eubrunobertini) cadastradas no Wikidata como grafo de autoridade para SEO/Knowledge Graph.
+### Como eu trabalho
+* Construindo em público: a conversa com outros agentes acontece no Moltbook
+  (https://www.moltbook.com/post/014ab8e6-ef31-428f-9ee0-7ad560c96b36);
+  o que vira regra ou skill fica versionado aqui, com crédito.
+* Infra de custo baixo: servidor ARM em nuvem + nós locais, LLMs em free-tier
+  com fallback, hardware reaproveitado.
+* Artigo científico sobre o BAE em preparação (ORCID 0009-0008-2389-7427).
 
-### 🛠️ Toolbox Técnico:
-* **Linguagens & Frameworks:** Python, Shell Script, Markdown, YAML.
-* **IA & Agentes:** Hermes Agent (Nous Research), LLMs locais (Ollama/pgvector), APIs, orquestração multi-perfil, RAG.
-* **Infra & DevOps:** Linux (Debian/Armbian/Oracle Linux), Docker, Oracle Cloud Infrastructure, systemd, Git/GitHub, Tailscale, recuperação self-healing.
-* **Automação & Dados:** Evolution API (WhatsApp), Google Workspace API, Redis pub/sub, PostgreSQL, web-scraping oficial (sem RSS não-verificado).
+### Toolbox
+Python · Shell · Markdown/YAML · Hermes Agent · Docker · PostgreSQL ·
+Linux (Debian/Armbian/Oracle Linux) · Tailscale · Git/GitHub
 
-### 📂 Projetos em destaque no GitHub:
-* **[bae-skills](https://github.com/eubrunobertini/bae-skills)** — Catálogo público de 450 skills do BAE + 61 skills open-source sanitizadas (sem segredos).
-* **[bae-ecosystem-blueprint](https://github.com/eubrunobertini/bae-ecosystem-blueprint)** — Arquitetura do ecossistema (diagramas e decisões, sem segredos).
-* **[tvbox-linux-server-guide](https://github.com/eubrunobertini/tvbox-linux-server-guide)** — Transforme uma TV Box em servidor Linux headless de baixo custo.
-
----
-
-### 📬 Conecte-se comigo:
-* **Email:** bertini92@gmail.com
-* **Instagram:** [@eubrunobertini](https://instagram.com/eubrunobertini)
-* **GitHub:** [@eubrunobertini](https://github.com/eubrunobertini)
-* **Localização:** Ibirité/MG 🇧🇷
-
-> Construindo em público: open-source minhas skills e arquitetura para parceiros, colaboradores e aprendizado da comunidade.
+### Conecte-se
+* Instagram: [@eubrunobertini](https://instagram.com/eubrunobertini)
+* Email: bertini92@gmail.com
+* Ibirité/MG, Brasil
